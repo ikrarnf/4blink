@@ -1,0 +1,93 @@
+/* App.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff1f2; /* Soft Pink background yang lebih fresh */
+  font-family: 'Poppins', sans-serif;
+  color: #4a4a4a;
+}
+
+.container {
+  max-width: 100%;  /* Ubah jadi 100% biar full satu layar */
+  margin: 0;        /* Hapus 'auto' biar dia nempel ke kiri, bukan ke tengah */
+  padding: 40px 60px; /* Kasih jarak napas: Atas-Bawah 40px, Kiri-Kanan 60px */
+}
+
+.header {
+  margin-bottom: 50px;
+  text-align: left; /* Rata Kiri sesuai request */
+  padding-left: 10px; /* Sedikit padding biar ga mepet banget sama pinggir */
+  border-left: 5px solid #b6f6fc; /* Aksen garis pink di kiri biar estetik */
+}
+
+.title {
+  font-size: 4rem; /* Diperbesar dikit biar jadi statement */
+  margin: 0;
+  color: #ffffff; 
+  font-weight: 700;
+  line-height: 1;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #ffffff;
+  font-weight: 400;
+  margin-top: 10px;
+  margin-left: 5px;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+/* Grid Layout */
+.playlist-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 Kolom per baris */
+  gap: 25px; /* Jarak antar kartu */
+}
+
+.spotify-card {
+  width: max-content;
+  transition: all 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  background: #62dde9; /* Card background putih biar rapi */
+}
+
+.spotify-card:hover {
+  transform: translateY(-5px); /* Efek naik dikit pas di-hover */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+}
+
+.footer {
+  margin-top: 80px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+/* Responsive: Biar di HP ga maksa 4 kolom (jadi kecil banget nanti) */
+@media (max-width: 1024px) {
+  .playlist-grid {
+    grid-template-columns: repeat(2, 1fr); /* Tablet: 2 kolom */
+  }
+}
+
+@media (max-width: 600px) {
+  .playlist-grid {
+    grid-template-columns: 1fr; /* HP: 1 kolom aja biar enak discroll */
+  }
+  
+  .header {
+    text-align: center;
+    border-left: none;
+    border-bottom: 3px solid #e11d48;
+    padding-bottom: 20px;
+  }
+  
+  .title {
+    font-size: 3rem;
+  }
+}

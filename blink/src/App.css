@@ -1,0 +1,117 @@
+/* App.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fdf2f8; /* Soft pink background */
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+.container {
+  max-width: none;
+  margin: 0;
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #3f8fef;
+}
+
+
+.header {
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin: 0;
+  color: #ffffff; /* Darker pink */
+  letter-spacing: 2px;
+}
+
+.subheading {
+  font-size: 1rem;
+  color: #ffffff;
+  font-weight: 300;
+  margin-top: 10px;
+}
+
+.playlist {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.song-card {
+  background: #b6f6fc;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.song-card:hover {
+  transform: translateY(-3px);
+}
+
+.song-info {
+  text-align: left;
+}
+
+.song-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.song-info p {
+  margin: 5px 0 0;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn-play {
+  background: #db2777;
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+}
+
+.btn-play:hover {
+  background: #be185d;
+}
+
+.btn-spotify {
+  color: #1DB954; /* Spotify Green */
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.btn-spotify:hover {
+  color: #1ed760;
+}
+
+.playlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
